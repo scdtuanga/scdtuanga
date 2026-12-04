@@ -1,12 +1,12 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=da54e13bb676"><img src="assets/hero-light.svg?v=0cbc59e600b1" width="100%" alt="Hi, I&#x27;m Elias"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3fe43db01391"><img src="assets/hero-light.svg?v=c1a8c639191c" width="100%" alt="Hi, I&#x27;m Elias"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=3ee3f1a59e3f"><img src="assets/about-light.svg?v=c04f04ea9c1f" width="100%" alt="About me"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=bf01964708ba"><img src="assets/stack-light.svg?v=3b79752d4b2f" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=7573e24019b3"><img src="assets/stats-light.svg?v=2ff98aa7ed6a" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=e5a4863382b0"><img src="assets/stats-light.svg?v=bb592249dded" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=37eb9fafe033"><img src="assets/streak-light.svg?v=e237c21e6630" width="100%" alt="Streak"></picture>
 
