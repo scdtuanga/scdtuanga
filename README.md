@@ -1,19 +1,19 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Elias"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=da54e13bb676"><img src="assets/hero-light.svg?v=0cbc59e600b1" width="100%" alt="Hi, I&#x27;m Elias"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=3ee3f1a59e3f"><img src="assets/about-light.svg?v=c04f04ea9c1f" width="100%" alt="About me"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=bf01964708ba"><img src="assets/stack-light.svg?v=3b79752d4b2f" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=7573e24019b3"><img src="assets/stats-light.svg?v=2ff98aa7ed6a" width="100%" alt="GitHub activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=37eb9fafe033"><img src="assets/streak-light.svg?v=e237c21e6630" width="100%" alt="Streak"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg?v=14b425402477"><img src="assets/wave-light.svg?v=7c5072fdf783" width="100%" alt=""></picture>
 
-<a href="https://github.com/scdtuanga?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
+<a href="https://github.com/scdtuanga?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg?v=1ed834a4cedc"><img src="assets/button-1-light.svg?v=c842707dfed9" width="auto" alt="All repositories"></picture></a>
 
-<a href="https://metawka.github.io/expressive-profile/?from=scdtuanga"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+<a href="https://metawka.github.io/expressive-profile/?from=scdtuanga"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg?v=6959e8b4cfa7"><img src="assets/credit-light.svg?v=0ba783e8d797" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
