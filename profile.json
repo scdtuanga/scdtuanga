@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "login": "Duxgfun",
+  "login": "scdtuanga",
   "seed": "#478EFF",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
@@ -20,7 +20,7 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Duxg",
+    "name": "Elias",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "cookie12",
@@ -31,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · JavaScript "
+        "label": "Python · JavaScript"
       }
     ]
   },
@@ -55,16 +55,16 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
-            "icon": "brand:react",
-            "label": "React"
+            "icon": "brand:python",
+            "label": "Python"
           },
           {
             "icon": "brand:javascript",
             "label": "JavaScript"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML"
           }
         ]
       },
@@ -119,12 +119,6 @@
   },
   "buttons": {
     "items": [
-      {
-        "icon": "language",
-        "label": "My website",
-        "url": "https://duxgg.fun",
-        "style": "filled"
-      },
       {
         "icon": "book_2",
         "label": "All repositories",
