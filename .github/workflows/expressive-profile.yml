@@ -38,6 +38,7 @@ jobs:
         shell: python
         run: |
           import base64
+          import hashlib
           import re
           from pathlib import Path
           avatar = "data:image/png;base64," + base64.b64encode(Path("assets/avatar.png").read_bytes()).decode("ascii")
@@ -47,6 +48,12 @@ jobs:
               if count != 1:
                   raise RuntimeError(f"Expected one embedded avatar in {path}")
               path.write_text(svg)
+          readme = Path("README.md")
+          def versioned(match):
+              path = match.group(1)
+              digest = hashlib.sha256(Path(path).read_bytes()).hexdigest()[:12]
+              return path + "?v=" + digest
+          readme.write_text(re.sub(r'(assets/[^"?]+\.svg)(?:\?v=[a-f0-9]+)?', versioned, readme.read_text()))
       - name: Commit updated profile
         run: |
           git config user.name "github-actions[bot]"
