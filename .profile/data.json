@@ -1,33 +1,29 @@
 {
- "key": "c786e3a",
- "stars": 3,
- "contributions": 39,
- "repos": 9,
+ "key": "224f2a98",
+ "stars": 8,
+ "contributions": 34,
+ "repos": 8,
  "followers": 0,
  "languages": [
   [
-   "JavaScript",
-   316135
+   "TypeScript",
+   100402
   ],
   [
-   "TypeScript",
-   136101
+   "Jupyter Notebook",
+   9768
+  ],
+  [
+   "Python",
+   8504
+  ],
+  [
+   "JavaScript",
+   2871
   ],
   [
    "HTML",
-   135022
-  ],
-  [
-   "CSS",
-   119747
-  ],
-  [
-   "Java",
-   99007
-  ],
-  [
-   "C",
-   75079
+   660
   ]
  ],
  "days": [
@@ -95,12 +91,12 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 0,
     "day": 27,
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 28,
     "today": false
    }
@@ -112,130 +108,109 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 4,
     "today": true
    },
-   null,
-   null,
-   null,
-   null,
    null
   ]
  ],
  "streak": {
   "current": 1,
-  "longest": 4
+  "longest": 1
  },
- "pins": [
-  {
-   "name": "novata",
-   "url": "https://github.com/Duxgfun/novata",
-   "text": "Pure minimalist audio visualizer for Windows. Features seamless wallpaper integration, symmetrical center-out waveform, custom Hex coloring, and in-app music streaming with minimal memory consumption.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "paperfly.site",
-   "url": "https://github.com/Duxgfun/paperfly.site",
-   "text": "A mini-web for sharing text, images, files, etc.",
-   "fork": false,
-   "stars": 1,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "TpVFX",
-   "url": "https://github.com/Duxgfun/TpVFX",
-   "text": "A minecraft teleport animation plugin",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  }
- ],
+ "pins": [],
  "all": [
   {
-   "name": "novata",
-   "url": "https://github.com/Duxgfun/novata",
-   "text": "Pure minimalist audio visualizer for Windows. Features seamless wallpaper integration, symmetrical center-out waveform, custom Hex coloring, and in-app music streaming with minimal memory consumption.",
+   "name": "Minecraft-Motd-For-Discord",
+   "url": "https://github.com/scdtuanga/Minecraft-Motd-For-Discord",
+   "text": "",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
    "topics": []
   },
   {
-   "name": "paperfly.site",
-   "url": "https://github.com/Duxgfun/paperfly.site",
-   "text": "A mini-web for sharing text, images, files, etc.",
+   "name": "CS-Data-10-Capstone-TranLamGiaTuan",
+   "url": "https://github.com/scdtuanga/CS-Data-10-Capstone-TranLamGiaTuan",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "scdtuanga",
+   "url": "https://github.com/scdtuanga/scdtuanga",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "BT_cuahang",
+   "url": "https://github.com/scdtuanga/BT_cuahang",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "phan_tich_du_lieu",
+   "url": "https://github.com/scdtuanga/phan_tich_du_lieu",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "elias-web-superlearner",
+   "url": "https://github.com/scdtuanga/elias-web-superlearner",
+   "text": "byelias",
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
    "topics": []
   },
   {
-   "name": "MythicItemSync",
-   "url": "https://github.com/Duxgfun/MythicItemSync",
-   "text": "MythicItemSync keeps MythicMobs items up to date across player inventories after reloads, safely and efficiently.",
+   "name": "Streamlit-Deploy",
+   "url": "https://github.com/scdtuanga/Streamlit-Deploy",
+   "text": "FAH",
    "fork": false,
    "stars": 1,
-   "language": "Java",
+   "language": "Python",
    "topics": []
   },
   {
-   "name": "hpu-score",
-   "url": "https://github.com/Duxgfun/hpu-score",
+   "name": "Project_STreamlit",
+   "url": "https://github.com/scdtuanga/Project_STreamlit",
    "text": "",
    "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
-  {
-   "name": "novata-website",
-   "url": "https://github.com/Duxgfun/novata-website",
-   "text": "website for Novata app",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Duxgfun",
-   "url": "https://github.com/Duxgfun/Duxgfun",
-   "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "TpVFX",
-   "url": "https://github.com/Duxgfun/TpVFX",
-   "text": "A minecraft teleport animation plugin",
-   "fork": false,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "deathscreen",
-   "url": "https://github.com/Duxgfun/deathscreen",
-   "text": "Plugin thay thế death screen mặc định của Minecraft bằng một death screen của dòng game soul.",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "RNG-Core",
-   "url": "https://github.com/Duxgfun/RNG-Core",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
+   "stars": 1,
+   "language": "Python",
    "topics": []
   }
  ]
