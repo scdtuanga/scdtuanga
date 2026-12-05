@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=bf01964708ba"><img src="assets/stack-light.svg?v=3b79752d4b2f" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=d08c8c4be209"><img src="assets/stats-light.svg?v=fa6570aa2ce3" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5afd53ffa259"><img src="assets/stats-light.svg?v=17688a5d5773" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=37eb9fafe033"><img src="assets/streak-light.svg?v=e237c21e6630" width="100%" alt="Streak"></picture>
 
