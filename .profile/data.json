@@ -1,5 +1,5 @@
 {
- "key": "bedeed7c",
+ "key": "57aff312",
  "stars": 8,
  "contributions": 30,
  "repos": 8,
@@ -120,9 +120,13 @@
    {
     "c": 1,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
