@@ -6,9 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=bf01964708ba"><img src="assets/stack-light.svg?v=3b79752d4b2f" width="100%" alt="Tech stack"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=d77e7a54d9be"><img src="assets/stats-light.svg?v=d56e3aba0f47" width="100%" alt="GitHub activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=87e59a3bf018"><img src="assets/stats-light.svg?v=eae005fc3285" width="100%" alt="GitHub activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=37eb9fafe033"><img src="assets/streak-light.svg?v=e237c21e6630" width="100%" alt="Streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=d6cb4a236f2d"><img src="assets/streak-light.svg?v=67e128b0d095" width="100%" alt="Streak"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg?v=14b425402477"><img src="assets/wave-light.svg?v=7c5072fdf783" width="100%" alt=""></picture>
 
